@@ -97,9 +97,9 @@
   {
     "objectID": "full_stack.html",
     "href": "full_stack.html",
-    "title": "about me",
+    "title": "About Me:",
     "section": "",
-    "text": "MarkDown Basics",
+    "text": "I am an Accounting major at BYU-Idaho with a Data Science certificate, graduating in April 2026, with a strong interest in tax accounting and financial problem-solving. After graduation, I plan to continue my education at Utah State University in the Master of Accounting (MAcc) program, where I hope to specialize in tax, specifically estate/trust tax. I am passionate about building a career where I can help individuals and businesses navigate complex tax matters with accuracy, integrity, and confidence. My time at BYU-Idaho has helped me develop a strong academic foundation, and I look forward to expanding that knowledge through graduate study and future professional experience.\nMarkDown Basics",
     "crumbs": [
       "Full Stack"
     ]
@@ -370,5 +370,15 @@
     "title": "Hunter Griffin’s CV",
     "section": "",
     "text": "Aug 2025 - Dec 2025 Premier Eye Care of Eastern Idaho, Idaho Falls, ID\n\nAccounting Intern\nAccounts Payable, Net Current Assets, Data Management, and Revenue Analyst\n\nJan 2024 - Apr 2024 Bingham Accounting Group, Baker City, OR\n\nTax Accounting Intern\nPrepared tax returns for review by partners, used Drake tax software, filed client 1099’s"
+  },
+  {
+    "objectID": "full_stack.html#accounting-major-and-data-science-certificate",
+    "href": "full_stack.html#accounting-major-and-data-science-certificate",
+    "title": "About Me:",
+    "section": "",
+    "text": "I am an Accounting major at BYU-Idaho with a Data Science certificate, graduating in April 2026, with a strong interest in tax accounting and financial problem-solving. After graduation, I plan to continue my education at Utah State University in the Master of Accounting (MAcc) program, where I hope to specialize in tax, specifically estate/trust tax. I am passionate about building a career where I can help individuals and businesses navigate complex tax matters with accuracy, integrity, and confidence. My time at BYU-Idaho has helped me develop a strong academic foundation, and I look forward to expanding that knowledge through graduate study and future professional experience.\nMarkDown Basics",
+    "crumbs": [
+      "Full Stack"
+    ]
   }
 ]
